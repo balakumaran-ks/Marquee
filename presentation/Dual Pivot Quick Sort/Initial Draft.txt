@@ -1,0 +1,56 @@
+##**starting time: ## April 13 2026 - 8 pm**
+
+
+Dual pivot quick sort - presentation draft
+
+we all know quick sort which is one of the best sorting algorithm [the quick sort algorithm]
+
+but [a reason for us to know dual pivot quick sort (reason maybe a curious question , a eureka moment , or a simple reference)]
+
+introducing dual pivot quick sort and why it's used 
+
+the alogorithm:
+	# need to choose 2 pivots instead of one 
+	      -> how?
+		-> what we did in traditional quick sort to choose a pivot?
+	      -> we choose the last element as the pivot.
+	      	-> why?
+	      -> it's easy maybe?
+		-> so if choosing last element as the pivot is easy.... which one is also easy to choose as a pivot. I mean in the traditional quick sort we had two choices , we choose to choose the last element as the pivot . what we could have done differently?
+	      -> choosing the first element as the pivot , I guess ?
+		-> What's stoping you to choose the first element as your pivot now?
+		-> So we're choosing two pivots [first element and last element]
+	
+	# compare those pivots => left pivot must be smaller than the right pivot => if not ? => swap them
+
+	# find the position of the left and right pivot such that [elements <= left pivot <= elements <= right pivot <= elements]
+
+	#do this recursively for every partition	
+
+
+visuals using the following array:
+[519, 540, 288, 974, 533, 191, 656, 788, 971, 528, 628, 107, 666, 784, 788, 326, 85, 515, 202, 372]
+
+Quotes to use:
+
+*If Java had true garbage collection, most programs would delete themselves upon execution.
+
+*In theory there is no difference between theory and practice. In practice there is.
+
+*Premature optimization is the root of all evil.
+
+*“When I wrote this code, only God and I understood what I did. Now only God knows.” – Anonymous
+
+*The function of good software is to make the complex appear to be simple.
+
+*You might not think that programmers are artists, but programming is an extremely creative profession. It’s logic-based creativity.	
+
+*“If you optimize everything, you will always be unhappy.” – Donald Knuth
+
+*To understand what recursion is, you must first understand recursion.
+
+
+
+
+
+## Draft finishing time : April 13 2026 10:05 pm

@@ -1,0 +1,15 @@
+Round 3 : (The Learnathon)
+This is the most crucial part of the interview process when you are applying for any role at Juspay.
+This is Approximately a 12-hour process.
+They will create an Exclusive Slack channel for us, From the Hiring Manager to technical staff and your buddy(the guide to help you throughout the process from the Juspay side) around 20 members will be there.
+The finishing time is not fixed if your buddy feels that we need time to solve the given problem he/she, will be extending it, So don’t worry about it.
+Coming to the problem they will give you a zip file, which will consist of a couple of Excel data and a word format question paper.
+They want us to analyze the given datasets for a couple of hours, and they simply ask some high-level questions to ensure that we understood the problem, the way it is meant to be.
+Finally, they ask to post our answers on the same channel.
+The way of communication between us and our buddy is via Slack chat or google meet(whenever needed), this completely depends on the buddy’s choice and our comfort, my buddy was used to guide me via google meet.
+For us, this process started around 11 AM in the morning, and the time to submit the final answers was extended to next day 10.30 AM.
+During this process, there may be a chance for Lead HR to have a formal talk with you, to know you are really interested for this role in Juspay.
+Tips :
+Don’t hesitate to ask any questions them.
+Try to learn the basics of Excel, SQL, or Python(Pandas)
+Get to know about API, Webhooks, EventTrigger

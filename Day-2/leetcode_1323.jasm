@@ -1,0 +1,94 @@
+Compiled from "leetcode_1323.java"
+class leetcode_1323 {
+  leetcode_1323();
+    Code:
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+
+  public static void main(java.lang.String[]);
+    Code:
+         0: new           #7                  // class java/util/Scanner
+         3: dup
+         4: getstatic     #9                  // Field java/lang/System.in:Ljava/io/InputStream;
+         7: invokespecial #15                 // Method java/util/Scanner."<init>":(Ljava/io/InputStream;)V
+        10: astore_1
+        11: aload_1
+        12: invokevirtual #18                 // Method java/util/Scanner.nextLong:()J
+        15: lstore_2
+        16: lconst_0
+        17: lstore        4
+        19: iconst_0
+        20: istore        11
+        22: lconst_1
+        23: lstore        7
+        25: lload_2
+        26: lstore        9
+        28: lload         9
+        30: lload         7
+        32: ldiv
+        33: ldc2_w        #22                 // long 9l
+        36: lcmp
+        37: ifle          51
+        40: lload         7
+        42: ldc2_w        #24                 // long 10l
+        45: lmul
+        46: lstore        7
+        48: goto          28
+        51: lload         7
+        53: lconst_0
+        54: lcmp
+        55: ifle          126
+        58: lload         9
+        60: lload         7
+        62: ldiv
+        63: l2i
+        64: istore        6
+        66: iload         6
+        68: bipush        6
+        70: if_icmpne     96
+        73: iload         11
+        75: ifne          96
+        78: lload         4
+        80: ldc2_w        #24                 // long 10l
+        83: lmul
+        84: ldc2_w        #22                 // long 9l
+        87: ladd
+        88: lstore        4
+        90: iconst_1
+        91: istore        11
+        93: goto          108
+        96: lload         4
+        98: ldc2_w        #24                 // long 10l
+       101: lmul
+       102: iload         6
+       104: i2l
+       105: ladd
+       106: lstore        4
+       108: lload         9
+       110: lload         7
+       112: lrem
+       113: lstore        9
+       115: lload         7
+       117: ldc2_w        #24                 // long 10l
+       120: ldiv
+       121: lstore        7
+       123: goto          51
+       126: getstatic     #26                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       129: ldc           #30                 // String %d becomes %d\n
+       131: iconst_2
+       132: anewarray     #2                  // class java/lang/Object
+       135: dup
+       136: iconst_0
+       137: lload_2
+       138: invokestatic  #32                 // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+       141: aastore
+       142: dup
+       143: iconst_1
+       144: lload         4
+       146: invokestatic  #32                 // Method java/lang/Long.valueOf:(J)Ljava/lang/Long;
+       149: aastore
+       150: invokevirtual #38                 // Method java/io/PrintStream.printf:(Ljava/lang/String;[Ljava/lang/Object;)Ljava/io/PrintStream;
+       153: pop
+       154: return
+}

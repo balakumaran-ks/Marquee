@@ -1,0 +1,40 @@
+Graph Terminologies
+
+Nodes/Vertex
+Edges
+Directed
+Undirected
+Weighted
+Loop/Cycle
+
+Degree
+Outgoing 
+Incoming
+Path
+Bipartite
+Hamiltonian
+
+
+
+Store all Node details in a file
+
+
+Store all Edges details as a  file - Graph
+
+
+Graph Representation
+Adjacency Matrix
+Adjacency List
+
+Travesre
+DFS
+BFS
+
+Algorithms
+Dijkstra
+Prim
+Kruskal
+
+Topological Sort
+
+Graph Coloring
